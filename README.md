@@ -1,4 +1,4 @@
-[![backend]()](https://github.com/AlineMilene/alinemilene/blob/main/backend.png)
+![backend](https://raw.githubusercontent.com/AlineMilene/alinemilene/main/backend.png)
 
 [![Github Badge](https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/alinemilene)](https://github.com/alinemilene)
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/alinemilene/)](https://www.linkedin.com/in/alinemilene/)
